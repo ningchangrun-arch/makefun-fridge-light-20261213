@@ -1,9 +1,9 @@
 import os
 
 SENTENCE = (
-    "3 a.m. and you're eating your brother's leftover pad thai from the "
-    "    "carton, whispering 'just a taste' — at breakfast you'll blame the "
-    "dog, who's been at Mum's all week.""
+    "3 a.m.: you're eating your brother's leftover pad thai from the "
+    "carton, whispering 'just a taste' — at breakfast you'll blame the "
+    "dog, who's at Mum's."
 )
 
 
